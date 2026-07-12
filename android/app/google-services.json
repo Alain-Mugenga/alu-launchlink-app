@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "580241423364",
+    "project_id": "alu-launchlink",
+    "storage_bucket": "alu-launchlink.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580241423364:android:3a59a8d795c8d6bb3e0951",
+        "android_client_info": {
+          "package_name": "com.example.alu_launchlink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtvRI6K0UmoBjmzAqtajUkmfQCCPYs4Y4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
